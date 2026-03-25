@@ -1,0 +1,310 @@
+solid Mesh
+  facet normal -1 0 0
+    outer loop
+      vertex -347.5 -10 15
+      vertex -347.5 10 15
+      vertex -347.5 -10 -15
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex -347.5 10 15
+      vertex -347.5 10 -15
+      vertex -347.5 -10 -15
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex -347.5 10 15
+      vertex -347.5 -10 15
+      vertex -327.5 10 15
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex -347.5 -10 15
+      vertex -327.5 -10 15
+      vertex -327.5 10 15
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -347.5 -10 -15
+      vertex -347.5 10 -15
+      vertex -327.5 -10 -15
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -347.5 10 -15
+      vertex -327.5 10 -15
+      vertex -327.5 -10 -15
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 347.5 -10 15
+      vertex 347.5 -10 -15
+      vertex 347.5 10 15
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 347.5 -10 -15
+      vertex 347.5 10 -15
+      vertex 347.5 10 15
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 347.5 10 -15
+      vertex 347.5 -10 -15
+      vertex 327.5 10 -15
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 347.5 -10 -15
+      vertex 327.5 -10 -15
+      vertex 327.5 10 -15
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 347.5 -10 15
+      vertex 347.5 10 15
+      vertex 327.5 -10 15
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 347.5 10 15
+      vertex 327.5 10 15
+      vertex 327.5 -10 15
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex -327.5 -10 15
+      vertex -327.5 -10 20
+      vertex -327.5 10 15
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex -327.5 -10 20
+      vertex -327.5 10 20
+      vertex -327.5 10 15
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 327.5 10 20
+      vertex 327.5 -10 20
+      vertex 327.5 10 15
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 327.5 -10 20
+      vertex 327.5 -10 15
+      vertex 327.5 10 15
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 327.5 -10 -15
+      vertex 327.5 -10 -20
+      vertex 327.5 10 -15
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 327.5 -10 -20
+      vertex 327.5 10 -20
+      vertex 327.5 10 -15
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex -327.5 10 -20
+      vertex -327.5 -10 -20
+      vertex -327.5 10 -15
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex -327.5 -10 -20
+      vertex -327.5 -10 -15
+      vertex -327.5 10 -15
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 327.5 -10 20
+      vertex 327.5 10 20
+      vertex -327.5 -10 20
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 327.5 10 20
+      vertex -327.5 10 20
+      vertex -327.5 -10 20
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex -327.5 -10 -15
+      vertex -327.5 -10 -20
+      vertex 327.5 -10 -20
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 327.5 -10 15
+      vertex 327.5 -10 20
+      vertex -327.5 -10 20
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex -327.5 -10 15
+      vertex -347.5 -10 15
+      vertex -347.5 -10 -15
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 327.5 -10 -15
+      vertex 347.5 -10 -15
+      vertex 347.5 -10 15
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 347.5 -10 15
+      vertex 327.5 -10 15
+      vertex 327.5 -10 -15
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 327.5 -10 15
+      vertex -327.5 -10 20
+      vertex 327.5 -10 -15
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 327.5 -10 -15
+      vertex -327.5 -10 20
+      vertex 327.5 -10 -20
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex -327.5 -10 20
+      vertex -327.5 -10 15
+      vertex 327.5 -10 -20
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 327.5 -10 -20
+      vertex -327.5 -10 15
+      vertex -327.5 -10 -15
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex -327.5 -10 15
+      vertex -347.5 -10 -15
+      vertex -327.5 -10 -15
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 327.5 10 -20
+      vertex 327.5 -10 -20
+      vertex -327.5 10 -20
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 327.5 -10 -20
+      vertex -327.5 -10 -20
+      vertex -327.5 10 -20
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 327.5 10 -15
+      vertex 327.5 10 -20
+      vertex -327.5 10 -20
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex -327.5 10 15
+      vertex -327.5 10 20
+      vertex 327.5 10 20
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 327.5 10 15
+      vertex 347.5 10 15
+      vertex 347.5 10 -15
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex -327.5 10 -15
+      vertex -347.5 10 -15
+      vertex -347.5 10 15
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex -347.5 10 15
+      vertex -327.5 10 15
+      vertex -327.5 10 -15
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex -327.5 10 15
+      vertex 327.5 10 20
+      vertex -327.5 10 -15
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex -327.5 10 -15
+      vertex 327.5 10 20
+      vertex -327.5 10 -20
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 327.5 10 20
+      vertex 327.5 10 15
+      vertex -327.5 10 -20
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex -327.5 10 -20
+      vertex 327.5 10 15
+      vertex 327.5 10 -15
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 327.5 10 15
+      vertex 347.5 10 -15
+      vertex 327.5 10 -15
+    endloop
+  endfacet
+endsolid Mesh
